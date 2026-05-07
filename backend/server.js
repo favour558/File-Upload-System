@@ -10,10 +10,13 @@
  const app = express ();
 //    MOUNTING EXPRESS AND CORS
  app.use (express.json ());
- app.use (cors ({
-  origin: ['http://localhost:5173'],
+ app.use(cors({
+  origin: [
+    'http://localhost:5173',
+    'https://file-upload-system-62xe7amq9-favour558s-projects.vercel.app'
+  ],
   credentials: true
- }))
+}));
   connectDB ();
 //    MOUNTING ROUTES
    app.use ('/auth',auth);
